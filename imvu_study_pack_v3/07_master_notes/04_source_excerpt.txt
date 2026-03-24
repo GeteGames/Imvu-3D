@@ -1,0 +1,8 @@
+Additional observations provided for V3 emphasized:
+- possible WebAssembly involvement
+- early proxy/Object.defineProperty interception
+- Puppeteer/Playwright for scalable instrumentation
+- offline binary header/decompression analysis
+- MITM / Local Overrides to rewrite runtime code in-flight
+
+This pack incorporates those directions as study tracks.
