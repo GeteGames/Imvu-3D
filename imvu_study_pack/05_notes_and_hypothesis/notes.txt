@@ -1,0 +1,12 @@
+CORE IDEA:
+Avatar = Base + Assets + Runtime Engine
+
+OPEN QUESTIONS:
+- Where is avatar controller?
+- How does look get applied internally?
+- What payload is required?
+
+NEXT STEPS:
+- Map runtime objects
+- Intercept look changes
+- Identify internal functions

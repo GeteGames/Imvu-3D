@@ -1,0 +1,1 @@
+curl https://asset-server-akm.imvu.com/asset/avatar/... > asset.bin
